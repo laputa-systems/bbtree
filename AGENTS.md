@@ -36,7 +36,7 @@
 
 ## Verification
 
-- Never run Miri (`cargo miri test`, any mode) in a coding session or a subagent. Local checks are `cargo fmt --check`, `cargo clippy -- -D warnings` and `cargo test`.
+- Never run Miri (`cargo miri test`, any mode) in a coding session or a subagent. Local checks are `make lint` and `make test`.
 
 ## Benchmark rule
 
