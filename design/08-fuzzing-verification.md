@@ -54,7 +54,9 @@ tags. Its narrow maps hold the same 328-byte values, which lookups clone.
   (stems stop at 40 bytes): the hash-tag tests of both maps cover them
   exactly (`bbtree/src/unsync/map/tests/hash_tag.rs`, `bbtree/src/map/tests.rs`). And
   `range` with lying keys, which may panic as std's does.
-- **Schedule.** `.github/workflows/fuzz.yml`, on the self-hosted bare-metal
+- **Schedule.** (Upstream's; this fork retired `fuzz.yml`, `perf.yml`,
+  `ci.yml` and `publish.yml` in `8c7ed2a`, and its CI runs only `make lint`
+  and `make test`.) `fuzz.yml`, on the self-hosted bare-metal
   runner `pittsburgh` (label `bbtree-perf`, which `perf.yml` shares, so their
   runs queue behind each other), for 30 minutes: Wednesdays at 10:17 UTC;
   for every release, before it merges (`ci.yml`, which it gates) and on
@@ -133,4 +135,4 @@ unbounded and a bug gives wrong answers that no sanitizer sees.
   default, which integers use. Fuzzing and `check_invariants` cover those.
 
 Locally: `cargo verus verify` (about two seconds once vstd is verified;
-Verus comes from `flake.nix`), and `verusfmt` formats `bbtree/src/proof/`. CI: `.github/workflows/verus.yml`.
+Verus comes from `flake.nix`), and `verusfmt` formats `bbtree/src/proof/`. Upstream's CI ran it in `verus.yml`, which this fork retired in `8c7ed2a`.

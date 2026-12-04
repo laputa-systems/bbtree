@@ -308,8 +308,8 @@ assumed whole.
 
 With Verus, as bbtree's proofs (`design/08-fuzzing-verification.md`):
 proofs on pure functions over bytes, the async calls to the storage left
-thin and unproven. `cargo verus focus -p bbtree-store` checks them, in CI
-too (`verus.yml`). The specs sit with the code they describe; the lemmas
+thin and unproven. `cargo verus focus -p bbtree-store` checks them (upstream's CI
+ran it in `verus.yml`, retired in this fork by `8c7ed2a`). The specs sit with the code they describe; the lemmas
 that prove them are in `wal/lemmas.rs`, which only Verus reads.
 
 - **Records round-trip** (proven, `wal/record.rs`). `encode` appends a

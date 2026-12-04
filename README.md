@@ -62,7 +62,7 @@ assert_eq!(map.get(&1), Some(&"one"));
 
 ### Agent's guide
 
-1. Implement `InlinkeKey` trait for best performance, check how String and Vec<u8> implement it. 
+1. Implement `InlineKey` trait for best performance, check how String and Vec<u8> implement it.
 2. Consider using batching api if semantically appropriate.
 3. Create an issue here if you see any performance regression.
 

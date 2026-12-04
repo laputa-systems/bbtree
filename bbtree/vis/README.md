@@ -111,7 +111,7 @@ By feature, in `src/`:
 - `site.rs`: the two pages, which one the address names, the header with
   the tabs between them, and the credit;
 - `explorer.rs`: the explorer, its panels and controls;
-- `post.rs`, `figure.rs`: the post, and a figure: its frame, the panels'
+- `post.rs`, `post_figure.rs`: the post, and a figure: its frame, the panels'
   state it owns, and the trees the figures share;
 - `performance_cards.rs`, `single_thread_chart.rs`, `concurrent_chart.rs`,
   `end_to_end_chart.rs`, `memory_chart.rs`, `architectures_chart.rs`,

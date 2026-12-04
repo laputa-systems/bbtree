@@ -756,7 +756,7 @@ that shape). Those races need controlled schedules.
 
 ### Shuttle
 
-Shuttle (`map/shuttle_tests.rs`, `.github/workflows/shuttle.yml`) runs a test's
+Shuttle (`map/shuttle_tests.rs`; upstream's `shuttle.yml`, retired in this fork by `8c7ed2a`) runs a test's
 threads one at a time and switches between them where the tree touches an
 atomic that threads share or waits for another thread
 (`tree/interleaving.rs`): a latch word, the root and last-leaf pointers, a
@@ -835,8 +835,8 @@ operations to assembly, `get_copied` for `u64` and `String` keys,
 `get_many_copied` and `insert`, for x86-64, x86-64-v4 and AArch64.
 `check.py` follows every path from each check that passes: a read of the
 node after it, other than of its latch word or under its latch, has to meet
-another check of the node on every path that returns. CI's `racing reads`
-job runs it with the last stable releases, the latest and the pinned
+another check of the node on every path that returns. Upstream's CI `racing reads`
+job (retired in this fork by `8c7ed2a`) ran it with the last stable releases, the latest and the pinned
 nightly. With the latest and the nightly it also plants three reloads, a
 leaf's entry read again after the leaf's check and an edge read again after
 its node's second check, in the descent and in the lanes, and fails unless
